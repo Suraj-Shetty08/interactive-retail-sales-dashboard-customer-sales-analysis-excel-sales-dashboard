@@ -1,11 +1,15 @@
-📊 Retail Sales Dashboard
+# 📊 Retail Sales Dashboard
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project presents an interactive retail sales dashboard built using Microsoft Excel.
 The dashboard analyzes customer purchase data and provides insights into sales performance across categories, demographics, seasons, and payment methods.
 
-🛠 Tools & Techniques Used
+## 🔗 Dataset Source
+Dataset used in this project is publicly available here:
+https://www.kaggle.com/datasets/hassanjameelahmed/store-sales?resource=download
+
+## 🛠 Tools & Techniques Used
 
 - Microsoft Excel
 
@@ -17,7 +21,7 @@ The dashboard analyzes customer purchase data and provides insights into sales p
 
 - Slicers (Interactive Filters)
 
-📂 Dataset Description
+## 📂 Dataset Description
 
 The dataset contains transactional retail data including:
 
@@ -41,14 +45,14 @@ The dataset contains transactional retail data including:
 
 - Each row represents a single customer purchase.
 
-📈 Dashboard Features
+## 📈 Dashboard Features
 
 ✔ Interactive slicers for dynamic filtering
 ✔ Multi-chart visual analysis
 ✔ Automated data cleaning via Power Query
 ✔ Categorized customer segmentation (Age Groups)
 
-📊 Key Insights
+## 📊 Key Insights
 
 - Electronics category generated the highest revenue.
 
@@ -58,7 +62,7 @@ The dataset contains transactional retail data including:
 
 - Payment method preference affects purchasing distribution.
 
-🧠 Skills Demonstrated
+## 🧠 Skills Demonstrated
 
 - Data Cleaning & Transformation
 
@@ -70,7 +74,7 @@ The dataset contains transactional retail data including:
 
 - Business Insight Generation
 
-🚀 How To Use
+## 🚀 How To Use
 
 - Download the Excel file
 
