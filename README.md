@@ -1,4 +1,5 @@
 📊 Retail Sales Dashboard
+
 📌 Project Overview
 
 This project presents an interactive retail sales dashboard built using Microsoft Excel.
@@ -78,7 +79,3 @@ The dataset contains transactional retail data including:
 - Use slicers to interact with the dashboard
 
 🔗 Built as part of my Data Analytics portfolio to demonstrate Excel dashboarding and data storytelling skills.
-
-Suraj Shetty
-
-⭐ If you found this project useful or interesting, consider giving it a star!
